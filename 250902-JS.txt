@@ -1,0 +1,72 @@
+const obj1 = {a:1}
+const obj2 = {a:1}
+console.log(obj1 === obj2)
+
+const fruitBasket = ['apple', 'banana', 'orange'];
+fruitBasket.unshift('melon');
+console.log(fruitBasket)
+
+
+
+let myint = 1;
+function increase(value){
+    return value += 1;
+}
+
+console.log(myint)
+console.log(increase(myint))
+
+
+let myCar = {
+    maker:"BMW",
+    color: "red"
+};
+
+console.log(myCar);
+
+
+function changeColer(car){
+    car.color = "blue";
+}
+
+console.log(myCar)
+changeColer(myCar)
+console.log(myCar)
+
+const greeter = function greet(name) {
+    console.log("hello " + name);
+};
+
+greeter("medic");
+
+
+
+var myInt = 1;
+if (myInt === 1){
+    var mySecondInt = 2;
+    console.log(mySecondInt);
+} 
+console.log(mySecondInt)
+
+
+const myCar2 = {
+    color: 'red',
+    logColor: function(){
+        console.log(this.color);
+    }
+}
+
+myCar2.logColor();
+
+
+
+function logThis(){
+    console.log(this);
+}
+
+logThis();
+
+
+setInterval(function() {
+    console.log(new Date());
+}, 1000);
